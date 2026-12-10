@@ -231,3 +231,5 @@ time_utc,book,exec_day,coin,side,kind,qty,px,mid,notional,fee,reduce_only,reason
 2026-12-08T00:02:10+00:00,paper,2026-12-08,HYPE,SELL,close,0.19,57.75305813,57.7675,10.97308104,0.00493789,,keluar dari buku,paper
 2026-12-08T00:02:10+00:00,paper,2026-12-08,XMR,BUY,close,0.03,317.06424625,316.985,9.51192739,0.00428037,,keluar dari buku,paper
 2026-12-09T00:02:11+00:00,paper,2026-12-09,ENA,BUY,open,92.0,0.1100175,0.10999,10.12160977,0.00455472,,masuk,paper
+2026-12-10T00:02:11+00:00,paper,2026-12-10,HYPE,BUY,open,0.16,64.24055613,64.2245,10.27848898,0.00462532,,masuk,paper
+2026-12-10T00:02:11+00:00,paper,2026-12-10,SOL,BUY,close,0.18,62.25706038,62.2415,11.20627087,0.00504282,,keluar dari buku,paper
