@@ -243,3 +243,4 @@ time_utc,book,exec_day,coin,side,kind,qty,px,mid,notional,fee,reduce_only,reason
 2026-12-14T00:02:11+00:00,paper,2026-12-14,LIT,BUY,close,6.0,2.09677406,2.09625,12.58064438,0.00566129,,keluar dari buku,paper
 2026-12-14T00:02:11+00:00,paper,2026-12-14,UNI,BUY,close,2.7,3.96894199,3.96795,10.71614337,0.00482226,,keluar dari buku,paper
 2026-12-14T00:02:11+00:00,paper,2026-12-14,ZEC,SELL,close,0.02,723.83399625,724.015,14.47667993,0.00651451,,keluar dari buku,paper
+2026-12-15T00:02:11+00:00,paper,2026-12-15,NEAR,SELL,open,4.4,2.29707559,2.29765,10.10713259,0.00454821,,masuk,paper
